@@ -8,7 +8,7 @@ Often the solutions have been to either *fork* a Github project or use the gradl
 
 ```gradle
 compile(project(':react-native-device-info')) {
-    exclude group: 'com.google.android.gcm'  // <-- exclude offending dependency
+    exclude group: 'com.google.android.gms'  // <-- exclude offending dependency
 }
 compile ("com.google.android.gms:play-services-gcm:11.8.0") {
     force = true  // <-- force my desired version
