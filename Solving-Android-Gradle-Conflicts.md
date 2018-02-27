@@ -19,7 +19,7 @@ compile ("com.google.android.gms:play-services-gcm:11.8.0") {
 
 You'll have a *much* easier time controlling these conflicts by performing the following technique, as documented in the Android Developer Document [Gradle Tips &amp; Tricks](https://developer.android.com/studio/build/gradle-tips.html) (Another good explanation [here](https://segunfamisa.com/posts/android-gradle-extra-properties)).  More and more, plugin authors are beginning to make their modules aware of *application-wide configuration properties*, just as this one.
 
-## Step 1:  :open_file_folder: `android/build.gradle`
+### Step 1:  :open_file_folder: `android/build.gradle`
 
 In your application's "root" gradle file, define global properties to be used by your app and all the modules you include into it:
 
@@ -40,7 +40,7 @@ allprojects {...}
 +}
 ```
 
-## Step 2:  :open_file_folder: `android/app/build.gradle`
+### Step 2:  :open_file_folder: `android/app/build.gradle`
 
 In your app module's `build.gradle`, implement your new *Global Configuration Properties*:
 
