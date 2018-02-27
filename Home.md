@@ -1,1 +1,1 @@
-- [Android Gradle Conflicts](Android-Solving-Gradle-Conflicts)
+- [Android Gradle Conflicts](Solving-Android-Gradle-Conflicts)
