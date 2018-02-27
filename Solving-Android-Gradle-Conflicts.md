@@ -65,4 +65,6 @@ dependencies {
 }
 ```
 
+## Example:  `react-native-device-info`
+
 For the example case of `react-native-device-info`, if you look at its [`build.gradle`](https://github.com/rebeccahughes/react-native-device-info/blob/master/android/build.gradle#L22), you can see that module is *aware* of the *global configuration property* **`googlePlayServicesVersion`**.  `react-native-device-info` is now happily aligned to your *own* desired version **`11.8.0`**.  Yay, no conflicts!
