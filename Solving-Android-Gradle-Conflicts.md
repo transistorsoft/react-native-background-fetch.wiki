@@ -34,7 +34,7 @@ allprojects {...}
 +    targetSdkVersion    = 26
 +    buildToolsVersion   = "26.0.2"
 +    supportLibVersion   = "26.1.0"
-+    playServicesVersion = "11.8.0"    
++    googlePlayServicesVersion = "11.8.0"    
 +}
 ```
 
@@ -58,8 +58,11 @@ android {
 
 dependencies {
 +    compile "com.android.support:appcompat-v7:$rootProject.supportLibVersion"
+     compile(project(':react-native-device-info'))
      .
      .
      .
 }
 ```
+
+For the example case of `react-native-device-info`, if you look at its [`build.gradle`](https://github.com/rebeccahughes/react-native-device-info/blob/master/android/build.gradle#L22), you can see that module is *aware* of the *global configuration property* **`googlePlayServicesVersion`**.  `react-native-device-info` is now happily aligned to your *own* desired version **`11.8.0`**.  Yay, no conflicts!
