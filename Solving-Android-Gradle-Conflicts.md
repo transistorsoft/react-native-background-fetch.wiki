@@ -4,7 +4,7 @@ The most common build-issues with Android apps are gradle conflicts between modu
 - Google `play-services` / `firebase` version.
 - Google support libraries (ie `appcompat-v4`, `appcompat-v7`)
 
-Often the solutions has been to either fork a Github project or use the gradle `exclude` / `force` directives:
+Often the solutions have been to either *fork* a Github project or use the gradle `exclude` / `force` directives:
 
 ```gradle
 compile(project(':react-native-device-info')) {
