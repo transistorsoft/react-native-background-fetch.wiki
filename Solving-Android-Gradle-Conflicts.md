@@ -67,4 +67,15 @@ dependencies {
 
 ## Example:  `react-native-device-info`
 
-For the example case of `react-native-device-info`, if you look at its [`build.gradle`](https://github.com/rebeccahughes/react-native-device-info/blob/master/android/build.gradle#L22), you can see that module is *aware* of the *global configuration property* **`googlePlayServicesVersion`**.  `react-native-device-info` is now happily aligned to your *own* desired version **`11.8.0`**.  Yay, no conflicts!
+For the example case of `react-native-device-info`, if you look at its [`build.gradle`](https://github.com/rebeccahughes/react-native-device-info/blob/master/android/build.gradle#L22), you can see that module is *aware* of the *global configuration property* **`googlePlayServicesVersion`**.  
+
+```gradle
+dependencies {
+    def googlePlayServicesVersion = project.hasProperty('googlePlayServicesVersion') ? project.googlePlayServicesVersion : "+"
+
+    compile 'com.facebook.react:react-native:+'
+    compile "com.google.android.gms:play-services-gcm:$googlePlayServicesVersion"
+}
+```
+
+`react-native-device-info` is now happily aligned to your *own* desired version **`11.8.0`** via your *application-wide configuration property* `googlePlayServicesVersion`.  Yay, no conflicts!
