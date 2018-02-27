@@ -1,5 +1,3 @@
-# Solving Android Gradle Conflicts.
-
 Once of the most common build-issues with Android apps are gradle conflicts between modules specifying different versions of:
 - `compileSdkVersion`
 - `buildToolsVersion`
